@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.bmicalculator.BMIController">
+  <padding>
+    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+  </padding>
+
+  <Label fx:id="lblWeight" text="Weight"/>
+  <TextField fx:id="tfWeight"/>
+  <Label fx:id="lblHeight" text="Height"/>
+  <TextField fx:id="tfHeight"/>
+  <Button fx:id="btnCalculate" text="button1" onAction="#onCalculateClick"/>
+  <Label fx:id="lblResult"/>
+
+  <Label fx:id="lblLocalTime"/>
+
+  <Button fx:id="button1" text="EN!" onAction="#onENClick"/>
+  <Button fx:id="button2" text="FR!" onAction="#onFRClick"/>
+  <Button fx:id="button3" text="UR!" onAction="#onURClick"/>
+  <Button fx:id="button4" text="VI!" onAction="#onVIClick"/>
+
+</VBox>
